@@ -2,9 +2,6 @@
   "uuid": "window-search-provider@quelltexter.org",
   "name": "Window Search Provider",
   "description": "Provide active windows as search results in overview",
-  "shell-version": [
-    "45",
-    "46"
-  ],
-  "url": "https://github.com/klorenz/gnome-shell-window-search-provider"
+  "shell-version": ["46", "47", "48", "49", "50", "51"],
+  "url": "https://github.com/Snorch/gnome-shell-window-search-provider"
 }
